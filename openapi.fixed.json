@@ -5894,6 +5894,12 @@
       "VipServiceInfo": {
         "type": "object",
         "properties": {
+          "id": {
+            "type": "string",
+            "description": "A stable identifier for the Service, assigned by the system. It is unique within the\ntailnet and, unlike the name, does not change when the Service is renamed.\n",
+            "readOnly": true,
+            "example": "vrf411111111CNTRL"
+          },
           "name": {
             "type": "string",
             "description": "The unique name of the Service.",
@@ -5950,6 +5956,12 @@
         "properties": {
           "addrs": {
             "$ref": "#/components/schemas/VipServiceInfoPutAddrs"
+          },
+          "id": {
+            "type": "string",
+            "description": "A stable identifier for the Service, assigned by the system. It is unique within the\ntailnet and, unlike the name, does not change when the Service is renamed.\n",
+            "readOnly": true,
+            "example": "vrf411111111CNTRL"
           },
           "name": {
             "type": "string",

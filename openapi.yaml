@@ -6376,6 +6376,13 @@ components:
         Each Service has a unique name within the tailnet, one IPv4 and one IPv6 address, optional comment, list of ports, 
         and optional tags.
       properties:
+        id:
+          type: string
+          readOnly: true
+          description: |
+            A stable identifier for the Service, assigned by the system. It is unique within the
+            tailnet and, unlike the name, does not change when the Service is renamed.
+          example: vrf411111111CNTRL
         name:
           type: string
           description: The unique name of the Service.
