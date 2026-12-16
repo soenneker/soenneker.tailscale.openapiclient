@@ -2378,10 +2378,10 @@
             "content": {
               "application/json": {
                 "schema": {
+                  "$ref": "#/components/schemas/Error",
                   "example": {
                     "message": "precondition failed, invalid old hash"
-                  },
-                  "$ref": "#/components/schemas/Error"
+                  }
                 }
               }
             }
@@ -8674,7 +8674,6 @@
         ],
         "type": "string",
         "description": "The status of the user.\n",
-        "example": "active",
         "x-enumDescriptions": {
           "active": "Last seen within 28 days.",
           "idle": "Last seen longer than 28 days.",
@@ -8682,6 +8681,7 @@
           "needs-approval": "Unable to join tailnet until approved.",
           "over-billing-limit": "Unable to join tailnet until billing count increased."
         },
+        "example": "active",
         "x-ms-enum": {
           "name": "UserStatus",
           "modelAsString": false,
@@ -10418,11 +10418,11 @@
           "ipport"
         ],
         "type": "string",
-        "example": "user",
         "x-enumDescriptions": {
           "user": "Specify \u0060user\u0060 if the \u0060previewFor\u0060 value is a user\u0027s email.\nNote that \u0060user\u0060 remains in the API for compatibility purposes,\nbut has been replaced by \u0060src\u0060 in policy files.\n",
           "ipport": "Specify \u0060ipport\u0060 if the \u0060previewFor\u0060 value is an IP address and port.\nNote that \u0060ipport\u0060 remains in the API for compatibility purposes,\nbut has been replaced by \u0060dst\u0060 in policy files.\n"
         },
+        "example": "user",
         "x-ms-enum": {
           "name": "TailnetTailnetAclPreviewType",
           "modelAsString": false,
@@ -10578,10 +10578,10 @@
         "content": {
           "application/json": {
             "schema": {
+              "$ref": "#/components/schemas/Error",
               "example": {
                 "message": "bad request"
-              },
-              "$ref": "#/components/schemas/Error"
+              }
             }
           }
         }
@@ -10591,10 +10591,10 @@
         "content": {
           "application/json": {
             "schema": {
+              "$ref": "#/components/schemas/Error",
               "example": {
                 "message": "payment required"
-              },
-              "$ref": "#/components/schemas/Error"
+              }
             }
           }
         }
@@ -10604,10 +10604,10 @@
         "content": {
           "application/json": {
             "schema": {
+              "$ref": "#/components/schemas/Error",
               "example": {
                 "message": "forbidden"
-              },
-              "$ref": "#/components/schemas/Error"
+              }
             }
           }
         }
@@ -10617,10 +10617,10 @@
         "content": {
           "application/json": {
             "schema": {
+              "$ref": "#/components/schemas/Error",
               "example": {
                 "message": "not found"
-              },
-              "$ref": "#/components/schemas/Error"
+              }
             }
           }
         }
@@ -10630,10 +10630,10 @@
         "content": {
           "application/json": {
             "schema": {
+              "$ref": "#/components/schemas/Error",
               "example": {
                 "message": "conflict"
-              },
-              "$ref": "#/components/schemas/Error"
+              }
             }
           }
         }
@@ -10643,10 +10643,10 @@
         "content": {
           "application/json": {
             "schema": {
+              "$ref": "#/components/schemas/Error",
               "example": {
                 "message": "too many requests"
-              },
-              "$ref": "#/components/schemas/Error"
+              }
             }
           }
         }
@@ -10656,10 +10656,10 @@
         "content": {
           "application/json": {
             "schema": {
+              "$ref": "#/components/schemas/Error",
               "example": {
                 "message": "internal server error"
-              },
-              "$ref": "#/components/schemas/Error"
+              }
             }
           }
         }
@@ -10669,10 +10669,10 @@
         "content": {
           "application/json": {
             "schema": {
+              "$ref": "#/components/schemas/Error",
               "example": {
                 "message": "not implemented"
-              },
-              "$ref": "#/components/schemas/Error"
+              }
             }
           }
         }
@@ -10682,10 +10682,10 @@
         "content": {
           "application/json": {
             "schema": {
+              "$ref": "#/components/schemas/Error",
               "example": {
                 "message": "bad gateway"
-              },
-              "$ref": "#/components/schemas/Error"
+              }
             }
           }
         }
@@ -10695,10 +10695,10 @@
         "content": {
           "application/json": {
             "schema": {
+              "$ref": "#/components/schemas/Error",
               "example": {
                 "message": "request took too long to process, please try again later"
-              },
-              "$ref": "#/components/schemas/Error"
+              }
             }
           }
         }
