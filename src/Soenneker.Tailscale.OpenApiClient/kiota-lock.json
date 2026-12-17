@@ -2,7 +2,7 @@
   "descriptionHash": "C519C44055F359DA5866E2AEA9B6C5BD996470C4EB37443072AC10E40953EAAEFF1E8B13874F553D13F4292CC4207394375F413BB512A5CC99A86D3375255925",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "TailscaleOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Tailscale.OpenApiClient",
